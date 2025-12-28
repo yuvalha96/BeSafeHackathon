@@ -25,7 +25,7 @@ const POINT_VALUES = {
 
 // get a specific user report?
 const getUserSummary = (req, res) => {
-    const db = readDB();
+    const db = readDB(); 
     const userID = parseInt(req.params.userID);
 
     // search for this user (use === for both type and value)

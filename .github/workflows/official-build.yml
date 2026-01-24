@@ -1,0 +1,11 @@
+name: Official-Build
+
+on: 
+    workflow_dispatch:
+    push:
+        branches:
+        - main
+
+jobs:
+  build:
+    uses: ./.github/workflows/reusable-build.yml

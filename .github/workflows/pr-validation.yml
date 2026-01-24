@@ -1,16 +1,11 @@
-name: PR Validation
+name: PR-Validation
 
-on: [pull_request, workflow_dispatch]
+on: 
+    workflow_dispatch:
+    pull_request:
+      branches:
+        - main
 
 jobs:
-  client:
-    uses: ./.github/workflows/reusable-test-npm.yml
-    with:
-      folder: ./client
-      npm-command: build
-  
-  server:
-    uses: ./.github/workflows/reusable-test-npm.yml
-    with:
-      folder: ./server
-      npm-command: lint
+  build:
+    uses: ./.github/workflows/reusable-build.yml
